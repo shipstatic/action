@@ -1,5 +1,5 @@
 name: 'ShipStatic'
-description: 'Deploy static websites, landing pages, and prototypes instantly on every push. Free, no account needed.'
+description: 'Upload your HTML on every push and get a link to share. Free, no account needed.'
 branding:
   icon: 'upload-cloud'
   color: 'orange'

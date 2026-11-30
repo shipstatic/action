@@ -1,6 +1,6 @@
-# Your site, live on every push
+# Your HTML, live on every push
 
-Deploy static websites, landing pages, and prototypes instantly from [ShipStatic](https://shipstatic.com), on every push. Free, no account needed.
+[ShipStatic](https://shipstatic.com) for GitHub Actions. Upload your HTML on every push and get a link to share. Free, no account needed.
 
 ## Try it in seconds, no account needed
 
@@ -38,7 +38,7 @@ Prefer to start from something complete? Five copy-paste workflows live in the [
 
 Open the run in your repository's **Actions** tab. The run's summary shows your site's address, something like `happy-cat-abc1234.shipstatic.com`, live the moment the job goes green.
 
-You get a link you can share right away, and a claim link. The site stays up for 3 days (the summary shows the exact date), and opening the claim link keeps it for good.
+You get a link you can share right away, and a claim link. The link works for 3 days (the summary shows the exact date), and opening the claim link keeps it for good.
 
 On pull requests the action also posts the address as a comment, updated in place on every push. Give the workflow `pull-requests: write` and there is nothing else to configure.
 
